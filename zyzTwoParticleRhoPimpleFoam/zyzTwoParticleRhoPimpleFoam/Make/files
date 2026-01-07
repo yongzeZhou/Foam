@@ -1,0 +1,3 @@
+zyzTwoParticleRhoPimpleFoam.C
+
+EXE = $(FOAM_APPBIN)/zyzTwoParticleRhoPimpleFoam
